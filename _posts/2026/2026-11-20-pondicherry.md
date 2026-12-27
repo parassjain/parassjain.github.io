@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Pondicherry, Auroville and Surfing (Solo)
-description: Everybody was busy, so I went to Pondicherry alone. A rented scooty, a disappointing Auroville, a night by the sea, and catching waves on my own at Serenity Beach.
+title: Pondicherry, Auroville and Surfing
+description: Solo weekend trip to Pondicherry on a rented scooty 🛵. Surfed the waves at Serenity Beach all by myself 🏄‍♂️, walked barefoot on Rock Beach at night 🌊, explored the colourful streets of the French Quarter 🏘️ and played board games on the hostel rooftop 🎲. Auroville, not so much 😅
 date: 2026-11-20 20:00:00 +0530
 image: "/images/2026/internal/pondicherry/cover.jpg"
 tags: ["_2026_", pondicherry, auroville, surfing]
