@@ -219,13 +219,6 @@ Then I got into the very narrow lanes and just kept riding, and ended up in the 
 
 I had already checked out, so I went back to the hostel's common area and opened my laptop to do some work. I dozed off instead. When I woke up a couple of hours later, people were watching TV around me.
 
-<div class="gallery-box">
-  <div class="gallery">
-    <img src="/images/2026/internal/pondicherry/IMG_7091.jpg" loading="lazy" alt="Sleepy selfie in the hostel common area">
-  </div>
-  <em>Just woke up</em>
-</div>
-
 In the evening I went back to the same road, to the same place where I'd had tea the night before. It was jam packed. I had a dosa and tea. The food was okayish.
 
 <div class="gallery-box">
